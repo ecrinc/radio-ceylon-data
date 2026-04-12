@@ -1,0 +1,1333 @@
+{
+  "feedbackUrl": "https://docs.google.com/forms/d/e/1FAIpQLScVbrCuhiwLpd_ugWIg4sgdQ1SClH8brYp2K2Km2MM1ajckiA/viewform?usp=header",
+  "stations": [
+    {
+      "id": "hiru-fm",
+      "name": "Hiru FM",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/",
+      "logoColor": "#e74c3c",
+      "logoText": "HF"
+    },
+    {
+      "id": "gold-fm",
+      "name": "Gold FM",
+      "language": "English",
+      "streamUrl": "https://radio.lotustechnologieslk.net:8000/stream/1/",
+      "logoColor": "#2ecc71",
+      "logoText": "GF"
+    },
+    {
+      "id": "shaa-fm",
+      "name": "Shaa FM",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden/stream/1/",
+      "logoColor": "#3498db",
+      "logoText": "SH"
+    },
+    {
+      "id": "sirasa-fm",
+      "name": "Sirasa FM",
+      "language": "Sinhala",
+      "streamUrl": "https://mbc.thestreamtech.com:8087/stream/1/",
+      "logoColor": "#8e44ad",
+      "logoText": "SI"
+    },
+    {
+      "id": "fm-derana",
+      "name": "FM Derana",
+      "language": "Sinhala",
+      "streamUrl": "https://cp12.serverse.com/proxy/fmderana/stream/1/",
+      "logoColor": "#e67e22",
+      "logoText": "FD"
+    },
+    {
+      "id": "sooryan-fm",
+      "name": "Sooriyan FM",
+      "language": "Tamil",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden/stream/1/",
+      "logoColor": "#9b59b6",
+      "logoText": "SO"
+    },
+    {
+      "id": "siyatha-fm",
+      "name": "Siyatha FM",
+      "language": "Sinhala",
+      "streamUrl": "https://dc02.onlineradio.voaplus.com/siyathafm",
+      "logoColor": "#e67e22",
+      "logoText": "SY"
+    },
+    {
+      "id": "sun-fm",
+      "name": "Sun FM",
+      "language": "English",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden/stream/1/",
+      "logoColor": "#f1c40f",
+      "logoText": "SU"
+    },
+    {
+      "id": "lakhanda",
+      "name": "Lakhanda",
+      "language": "Sinhala",
+      "streamUrl": "https://cp12.serverse.com/proxy/itnfm?mp=/stream",
+      "logoColor": "#1abc9c",
+      "logoText": "LK"
+    },
+    {
+      "id": "y-fm",
+      "name": "Y FM",
+      "language": "Sinhala",
+      "streamUrl": "https://mbc.thestreamtech.com:7032/",
+      "logoColor": "#2c3e50",
+      "logoText": "YF"
+    },
+    {
+      "id": "kiss-fm",
+      "name": "Kiss FM",
+      "language": "English",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/kissfm",
+      "logoColor": "#e91e63",
+      "logoText": "KF"
+    },
+    {
+      "id": "lite-fm",
+      "name": "Lite FM",
+      "language": "English",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/lite878",
+      "logoColor": "#00bcd4",
+      "logoText": "LF"
+    },
+    {
+      "id": "rhythm-fm",
+      "name": "Rhythm FM",
+      "language": "English",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/rhythmfm",
+      "logoColor": "#ff5722",
+      "logoText": "RH"
+    },
+    {
+      "id": "real-radio",
+      "name": "Real Radio",
+      "language": "English",
+      "streamUrl": "https://srv01.onlineradio.voaplus.com/realfm",
+      "logoColor": "#607d8b",
+      "logoText": "RR"
+    },
+    {
+      "id": "fox-fm",
+      "name": "Fox FM",
+      "language": "English",
+      "streamUrl": "https://cp11.serverse.com/proxy/foxfm/stream/;stream.mp3",
+      "logoColor": "#ff9800",
+      "logoText": "FX"
+    },
+    {
+      "id": "rasa-fm",
+      "name": "Rasa FM",
+      "language": "Sinhala",
+      "streamUrl": "https://sonic01.instainternet.com/8084/stream",
+      "logoColor": "#4caf50",
+      "logoText": "RA"
+    },
+    {
+      "id": "rangiri",
+      "name": "Rangiri Sri Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://rangiri.radioca.st/stream/1/",
+      "logoColor": "#795548",
+      "logoText": "RG"
+    },
+    {
+      "id": "shraddha",
+      "name": "Shraddha Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/kqxjpewq?mp=/stream/1/",
+      "logoColor": "#673ab7",
+      "logoText": "SR"
+    },
+    {
+      "id": "sitha-fm",
+      "name": "Sitha FM",
+      "language": "Sinhala",
+      "streamUrl": "https://shaincast.caster.fm:48148/listen.mp3",
+      "logoColor": "#009688",
+      "logoText": "ST"
+    },
+    {
+      "id": "v-fm",
+      "name": "V FM",
+      "language": "Sinhala",
+      "streamUrl": "https://dc1.serverse.com/proxy/fmlanka/stream/1/",
+      "logoColor": "#3f51b5",
+      "logoText": "VF"
+    },
+    {
+      "id": "vasantham",
+      "name": "Vasantham",
+      "language": "Tamil",
+      "streamUrl": "https://cp12.serverse.com/proxy/vasanthamfm/stream/1/",
+      "logoColor": "#cddc39",
+      "logoText": "VA"
+    },
+    {
+      "id": "bathusha",
+      "name": "Bathusha Radio",
+      "language": "Tamil",
+      "streamUrl": "https://eu10.fastcast4u.com:14550/stream",
+      "logoColor": "#ff5252",
+      "logoText": "BA"
+    },
+    {
+      "id": "imai-fm",
+      "name": "Imai FM",
+      "language": "Tamil",
+      "streamUrl": "https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream/1/",
+      "logoColor": "#26a69a",
+      "logoText": "IM"
+    },
+    {
+      "id": "bestcoast-fm",
+      "name": "Bestcoast FM",
+      "language": "English",
+      "streamUrl": "https://streams.radio.co/sea5dddd6b/listen",
+      "logoColor": "#42a5f5",
+      "logoText": "BC"
+    },
+    {
+      "id": "krushi",
+      "name": "Krushi Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://radioserver.krushiradio.lk:8000/radio.mp3",
+      "logoColor": "#8d6e63",
+      "logoText": "KR"
+    },
+    {
+      "id": "shakthi-fm",
+      "name": "Shakthi FM",
+      "language": "Tamil",
+      "streamUrl": "https://mbc.thestreamtech.com:8086/index.html/stream",
+      "logoColor": "#3498db",
+      "logoText": "SH"
+    },
+    {
+      "id": "neth-fm",
+      "name": "NETH FM",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/nethfm/stream",
+      "logoColor": "#e74c3c",
+      "logoText": "NE"
+    },
+    {
+      "id": "athavan-radio",
+      "name": "Athavan Radio",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/6bidobihq1luv",
+      "logoColor": "#006064",
+      "logoText": "AT"
+    },
+    {
+      "id": "slbc-asia-hindi-service",
+      "name": "SLBC Asia Hindi Service",
+      "language": "Sinhala",
+      "streamUrl": "http://220.247.227.6:8000/Asiastream",
+      "logoColor": "#26a69a",
+      "logoText": "SA"
+    },
+    {
+      "id": "slbc-tamil",
+      "name": "SLBC Tamil",
+      "language": "Tamil",
+      "streamUrl": "http://220.247.227.20:8000/Threndralstream",
+      "logoColor": "#bf360c",
+      "logoText": "ST"
+    },
+    {
+      "id": "slbc-tamil-national-service",
+      "name": "SLBC Tamil National Service",
+      "language": "Tamil",
+      "streamUrl": "http://220.247.227.6:8000/Tnsstream",
+      "logoColor": "#42a5f5",
+      "logoText": "ST"
+    },
+    {
+      "id": "slbc-sinhala",
+      "name": "SLBC Sinhala",
+      "language": "Sinhala",
+      "streamUrl": "http://220.247.227.6:8000/Snsstream",
+      "logoColor": "#f39c12",
+      "logoText": "SS"
+    },
+    {
+      "id": "ran-fm",
+      "name": "Ran FM",
+      "language": "Sinhala",
+      "streamUrl": "http://207.148.74.192:7860/ran.mp3",
+      "logoColor": "#006064",
+      "logoText": "RA"
+    },
+    {
+      "id": "parani-gee",
+      "name": "Parani Gee",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/18wvhnvmd18uv",
+      "logoColor": "#2e7d32",
+      "logoText": "PG"
+    },
+    {
+      "id": "slbc-sinhala-commercial",
+      "name": "SLBC Sinhala Commercial",
+      "language": "Sinhala",
+      "streamUrl": "http://220.247.227.6:8000/Scomstream",
+      "logoColor": "#2ecc71",
+      "logoText": "SS"
+    },
+    {
+      "id": "slbc-sinhala-national-service",
+      "name": "SLBC Sinhala National Service",
+      "language": "Sinhala",
+      "streamUrl": "http://220.247.227.6:8000/Snsstream",
+      "logoColor": "#e91e63",
+      "logoText": "SS"
+    },
+    {
+      "id": "vaanam-fm",
+      "name": "Vaanam FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3",
+      "logoColor": "#00695c",
+      "logoText": "VA"
+    },
+    {
+      "id": "sinhala-radio",
+      "name": "Sinhala Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#6a1b9a",
+      "logoText": "SI"
+    },
+    {
+      "id": "slbc-thendral",
+      "name": "SLBC Thendral",
+      "language": "Tamil",
+      "streamUrl": "http://220.247.227.20:8000/Threndralstream",
+      "logoColor": "#2ecc71",
+      "logoText": "ST"
+    },
+    {
+      "id": "slbc-city-fm",
+      "name": "SLBC City FM",
+      "language": "English",
+      "streamUrl": "http://220.247.227.20:8000/citystream",
+      "logoColor": "#006064",
+      "logoText": "SC"
+    },
+    {
+      "id": "shree-fm",
+      "name": "Shree FM",
+      "language": "English",
+      "streamUrl": "https://stream.zeno.fm/n0td29xv0p8uv",
+      "logoColor": "#2e7d32",
+      "logoText": "SH"
+    },
+    {
+      "id": "tubetamil-fm",
+      "name": "TubeTamil FM",
+      "language": "Tamil",
+      "streamUrl": "http://s2.voscast.com:12084/.mp3",
+      "logoColor": "#ff9800",
+      "logoText": "TU"
+    },
+    {
+      "id": "yes-fm",
+      "name": "Yes Fm",
+      "language": "English",
+      "streamUrl": "http://live.trusl.com:1150/;",
+      "logoColor": "#607d8b",
+      "logoText": "YE"
+    },
+    {
+      "id": "tamil-fm",
+      "name": "Tamil FM",
+      "language": "Tamil",
+      "streamUrl": "https://shaincast.caster.fm:47814/listen.mp3",
+      "logoColor": "#ff9800",
+      "logoText": "TA"
+    },
+    {
+      "id": "itn-fm",
+      "name": "ITN FM",
+      "language": "Sinhala",
+      "streamUrl": "https://cp12.serverse.com/proxy/itnfm?mp=/stream",
+      "logoColor": "#2e7d32",
+      "logoText": "IT"
+    },
+    {
+      "id": "seth-fm",
+      "name": "Seth FM",
+      "language": "Sinhala",
+      "streamUrl": "https://listen.radioking.com/radio/384487/stream/435781",
+      "logoColor": "#1abc9c",
+      "logoText": "SE"
+    },
+    {
+      "id": "muslim-vanoli",
+      "name": "Muslim Vanoli",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.muslimvanoli.com:1035/stream",
+      "logoColor": "#f57f17",
+      "logoText": "MV"
+    },
+    {
+      "id": "tharu-radio",
+      "name": "Tharu Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.starfm.lk:12265/stream",
+      "logoColor": "#795548",
+      "logoText": "TH"
+    },
+    {
+      "id": "siya-handa-radio",
+      "name": "Siya Handa Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/siyahanda/stream",
+      "logoColor": "#880e4f",
+      "logoText": "SH"
+    },
+    {
+      "id": "classic-radio-online",
+      "name": "Classic Radio Online",
+      "language": "Sinhala",
+      "streamUrl": "https://media-ice.musicradio.com/ClassicFMMP3",
+      "logoColor": "#e65100",
+      "logoText": "CL"
+    },
+    {
+      "id": "thenaruvi-fm",
+      "name": "Thenaruvi FM",
+      "language": "Tamil",
+      "streamUrl": "https://shaincast.caster.fm:47814/listen.mp3",
+      "logoColor": "#8d6e63",
+      "logoText": "TH"
+    },
+    {
+      "id": "lak-fm",
+      "name": "Lak FM",
+      "language": "Sinhala",
+      "streamUrl": "https://r1.comcities.com/proxy/oxmycwll/stream",
+      "logoColor": "#e91e63",
+      "logoText": "LA"
+    },
+    {
+      "id": "legends-966",
+      "name": "Legends 96.6",
+      "language": "English",
+      "streamUrl": "https://mbc.thestreamtech.com:8585/index.html?sid=1",
+      "logoColor": "#ff5722",
+      "logoText": "LE"
+    },
+    {
+      "id": "sky-radio-sri-lanka",
+      "name": "Sky Radio Sri Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/skyradio/stream",
+      "logoColor": "#1565c0",
+      "logoText": "SK"
+    },
+    {
+      "id": "mahima-radio",
+      "name": "Mahima Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://mahimaradio.radioca.st/stream/1/",
+      "logoColor": "#2e7d32",
+      "logoText": "MA"
+    },
+    {
+      "id": "sudila-radio-sri-lanka",
+      "name": "Sudila Radio Sri Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/sudila/stream",
+      "logoColor": "#00bcd4",
+      "logoText": "SU"
+    },
+    {
+      "id": "wow-radio",
+      "name": "WoW Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/wowradio/stream",
+      "logoColor": "#e67e22",
+      "logoText": "WO"
+    },
+    {
+      "id": "pawura-radio",
+      "name": "Pawura Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/pawura/stream",
+      "logoColor": "#ff5722",
+      "logoText": "PA"
+    },
+    {
+      "id": "vfm",
+      "name": "VFM",
+      "language": "Sinhala",
+      "streamUrl": "https://dc1.serverse.com/proxy/fmlanka/stream",
+      "logoColor": "#6a1b9a",
+      "logoText": "VF"
+    },
+    {
+      "id": "rajarata-sevaya-live",
+      "name": "Rajarata Sevaya Live",
+      "language": "Sinhala",
+      "streamUrl": "http://220.247.227.20:8000/rajaratastream",
+      "logoColor": "#4caf50",
+      "logoText": "RS"
+    },
+    {
+      "id": "slbc-yaal-fm",
+      "name": "SLBC Yaal FM",
+      "language": "Tamil",
+      "streamUrl": "http://220.247.227.6:8000/Yaalstream",
+      "logoColor": "#607d8b",
+      "logoText": "SY"
+    },
+    {
+      "id": "batti-fm",
+      "name": "Batti FM",
+      "language": "Tamil",
+      "streamUrl": "https://battifm.stream.laut.fm/battifm",
+      "logoColor": "#1abc9c",
+      "logoText": "BA"
+    },
+    {
+      "id": "minnal-fm-radio",
+      "name": "Minnal FM Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/szk7eyhhzd0uv",
+      "logoColor": "#e91e63",
+      "logoText": "MI"
+    },
+    {
+      "id": "radio-taalam",
+      "name": "Radio Taalam",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/taalam/stream",
+      "logoColor": "#bf360c",
+      "logoText": "TA"
+    },
+    {
+      "id": "home-shakthi-fm",
+      "name": "Home Shakthi Fm",
+      "language": "Tamil",
+      "streamUrl": "http://live.trusl.com:1160/;",
+      "logoColor": "#006064",
+      "logoText": "HS"
+    },
+    {
+      "id": "cool-fm-sri-lanka",
+      "name": "CoOL FM Sri Lanka",
+      "language": "English",
+      "streamUrl": "http://icecast01.hotdanceradio.com/128.mp3",
+      "logoColor": "#cddc39",
+      "logoText": "CO"
+    },
+    {
+      "id": "freefmlk",
+      "name": "Freefm.lk",
+      "language": "English",
+      "streamUrl": "http://stream.zenolive.com/z7q96fbw7rquv",
+      "logoColor": "#f39c12",
+      "logoText": "FL"
+    },
+    {
+      "id": "daham-gagana",
+      "name": "Daham Gagana",
+      "language": "Sinhala",
+      "streamUrl": "https://cp12.serverse.com/proxy/fdcpgwaf?mp=/stream",
+      "logoColor": "#42a5f5",
+      "logoText": "DG"
+    },
+    {
+      "id": "swadeshiya-sevaya-live",
+      "name": "Swadeshiya Sevaya Live",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/yrmzpgy33d0uv",
+      "logoColor": "#ff5722",
+      "logoText": "SS"
+    },
+    {
+      "id": "punnagai-radio",
+      "name": "Punnagai Radio",
+      "language": "Tamil",
+      "streamUrl": "https://onair.punnagairadio.com/8146/stream",
+      "logoColor": "#f39c12",
+      "logoText": "PU"
+    },
+    {
+      "id": "golden-maple-radio",
+      "name": "Golden Maple Radio",
+      "language": "Sinhala",
+      "streamUrl": "http://s46.myradiostream.com:11156/;",
+      "logoColor": "#26a69a",
+      "logoText": "GM"
+    },
+    {
+      "id": "star-fm",
+      "name": "Star FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.starfm.lk:12025/stream",
+      "logoColor": "#bf360c",
+      "logoText": "ST"
+    },
+    {
+      "id": "radio-iskole",
+      "name": "Radio Iskole",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/iskole/stream",
+      "logoColor": "#2e7d32",
+      "logoText": "IS"
+    },
+    {
+      "id": "ridma-fm",
+      "name": "Ridma FM",
+      "language": "Sinhala",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM08AAC125_SC",
+      "logoColor": "#f57f17",
+      "logoText": "RI"
+    },
+    {
+      "id": "radioeka",
+      "name": "Radioeka",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/n86me57rzv8uv",
+      "logoColor": "#673ab7",
+      "logoText": "RA"
+    },
+    {
+      "id": "amuthu-fm",
+      "name": "Amuthu FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/k9e5pmbktp8uv?rj-ttl=5&rj-tok=AAABf08CPAEA81pTW6A8ppdLhw",
+      "logoColor": "#bf360c",
+      "logoText": "AM"
+    },
+    {
+      "id": "apayy-mint",
+      "name": "APayy Mint",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/dinamina?mp=/stream",
+      "logoColor": "#2e7d32",
+      "logoText": "AM"
+    },
+    {
+      "id": "thuthi-fm-jm-media",
+      "name": "Thuthi FM Jm Media",
+      "language": "Sinhala",
+      "streamUrl": "https://shaincast.caster.fm:47814/listen.mp3",
+      "logoColor": "#ff5252",
+      "logoText": "TJ"
+    },
+    {
+      "id": "big-fm-jaffna",
+      "name": "Big FM Jaffna",
+      "language": "Tamil",
+      "streamUrl": "https://s5.voscast.com:9539/s5.voscast.com",
+      "logoColor": "#880e4f",
+      "logoText": "BJ"
+    },
+    {
+      "id": "lord-radio",
+      "name": "Lord Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://lordsradio.radioca.st/stream",
+      "logoColor": "#006064",
+      "logoText": "LO"
+    },
+    {
+      "id": "king-fm-tamil",
+      "name": "King FM Tamil",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/c3t0zfhxrkxvv",
+      "logoColor": "#795548",
+      "logoText": "KT"
+    },
+    {
+      "id": "kandurata-fm-live",
+      "name": "Kandurata FM Live",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ncrf3ma43d0uv",
+      "logoColor": "#006064",
+      "logoText": "KA"
+    },
+    {
+      "id": "ruhunu-sevaya-live",
+      "name": "Ruhunu Sevaya Live",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/4b459vb43d0uv",
+      "logoColor": "#2e7d32",
+      "logoText": "RS"
+    },
+    {
+      "id": "fm-heart",
+      "name": "FM Heart",
+      "language": "Sinhala",
+      "streamUrl": "https://cast3.my-control-panel.com/proxy/fmheartn/stream",
+      "logoColor": "#4caf50",
+      "logoText": "HE"
+    },
+    {
+      "id": "kk-fm",
+      "name": "KK FM",
+      "language": "Sinhala",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KKFMFMAAC_SC",
+      "logoColor": "#bf360c",
+      "logoText": "KK"
+    },
+    {
+      "id": "beat-fm-sri-lanka",
+      "name": "Beat FM Sri lanka",
+      "language": "English",
+      "streamUrl": "http://shaincast.caster.fm:47814/listen.mp3",
+      "logoColor": "#ff5252",
+      "logoText": "BE"
+    },
+    {
+      "id": "tamil-flash-fm",
+      "name": "Tamil Flash FM",
+      "language": "Tamil",
+      "streamUrl": "http://stream.zeno.fm/4su4xk97gwzuv",
+      "logoColor": "#ff9800",
+      "logoText": "TF"
+    },
+    {
+      "id": "apayy-radio-hitz",
+      "name": "APayy Radio Hitz",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/dinamina?mp=/stream",
+      "logoColor": "#2e7d32",
+      "logoText": "AH"
+    },
+    {
+      "id": "ransara-radio",
+      "name": "Ransara Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/gb419u722yzuv",
+      "logoColor": "#00695c",
+      "logoText": "RA"
+    },
+    {
+      "id": "fm-kasun",
+      "name": "FM – KASUN",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/545cuf6fk98uv",
+      "logoColor": "#e67e22",
+      "logoText": "KA"
+    },
+    {
+      "id": "isaifm",
+      "name": "IsaiFM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/7b78sdv2x1zuv?rj-ttl=5&rj-tok=AAABcpNPz9cA2-OkNPSzHfDstA",
+      "logoColor": "#8d6e63",
+      "logoText": "IS"
+    },
+    {
+      "id": "tamil-clubhouse-radio",
+      "name": "Tamil Clubhouse Radio",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/u8nt64f6sfeuv",
+      "logoColor": "#2e7d32",
+      "logoText": "TC"
+    },
+    {
+      "id": "asiatamil-fm",
+      "name": "AsiaTamil FM",
+      "language": "Tamil",
+      "streamUrl": "http://streaming.radio.co/s0cfc93915/listen",
+      "logoColor": "#e67e22",
+      "logoText": "AS"
+    },
+    {
+      "id": "hela-fm",
+      "name": "Hela FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/yz9ewrvmffhvv",
+      "logoColor": "#bf360c",
+      "logoText": "HE"
+    },
+    {
+      "id": "parani-gee-radio-40s-to-80s",
+      "name": "Parani Gee Radio 40's to 80's",
+      "language": "Sinhala",
+      "streamUrl": "http://151.80.42.191:8288/stream",
+      "logoColor": "#e74c3c",
+      "logoText": "PG"
+    },
+    {
+      "id": "danuja-fm",
+      "name": "Danuja FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/4gbxxfssf48uv",
+      "logoColor": "#f39c12",
+      "logoText": "DA"
+    },
+    {
+      "id": "appuchi-radio",
+      "name": "Appuchi Radio",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/rs12w2pdt7zuv.aac?rj-ttl=5&rj-tok=AAABc80DOMYAvgTn7hnIyq0D8A",
+      "logoColor": "#4caf50",
+      "logoText": "AP"
+    },
+    {
+      "id": "dam-saba-guwan-handa",
+      "name": "Dam Saba Guwan Handa",
+      "language": "Sinhala",
+      "streamUrl": "http://s6.voscast.com:8112/;",
+      "logoColor": "#00695c",
+      "logoText": "DS"
+    },
+    {
+      "id": "vanni-fm",
+      "name": "Vanni FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/b7r4g189bm8uv",
+      "logoColor": "#1abc9c",
+      "logoText": "VA"
+    },
+    {
+      "id": "pulmoddai-radio",
+      "name": "Pulmoddai Radio",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/0k3c1ta2kg8uv",
+      "logoColor": "#e74c3c",
+      "logoText": "PU"
+    },
+    {
+      "id": "saththam-fm",
+      "name": "Saththam FM",
+      "language": "Tamil",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#ff5722",
+      "logoText": "SA"
+    },
+    {
+      "id": "naada-fm",
+      "name": "Naada FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/p60rh8944c9uv",
+      "logoColor": "#00bcd4",
+      "logoText": "NA"
+    },
+    {
+      "id": "buzz-radio",
+      "name": "Buzz Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://listen.181fm.com/181-buzz_128k.mp3?noPreRoll=true",
+      "logoColor": "#d32f2f",
+      "logoText": "BU"
+    },
+    {
+      "id": "sihasara-radio",
+      "name": "Sihasara Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/4b459vb43d0uv",
+      "logoColor": "#cddc39",
+      "logoText": "SI"
+    },
+    {
+      "id": "sinhala-music-radio",
+      "name": "Sinhala Music Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#f39c12",
+      "logoText": "SM"
+    },
+    {
+      "id": "mathaya-radio",
+      "name": "Mathaya Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/p2vp54eg8tzuv",
+      "logoColor": "#607d8b",
+      "logoText": "MA"
+    },
+    {
+      "id": "punnakai-fm",
+      "name": "Punnakai FM",
+      "language": "Tamil",
+      "streamUrl": "https://onair.punnagairadio.com/8146/stream",
+      "logoColor": "#d32f2f",
+      "logoText": "PU"
+    },
+    {
+      "id": "sl-hit-radio",
+      "name": "SL Hit Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/6qramq1e308uv",
+      "logoColor": "#3498db",
+      "logoText": "SH"
+    },
+    {
+      "id": "sikaram-fm",
+      "name": "Sikaram FM",
+      "language": "Tamil",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#1abc9c",
+      "logoText": "SI"
+    },
+    {
+      "id": "dj-shifan-sc-radio",
+      "name": "Dj Shifan SC Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/8vw9hec3kwzuv",
+      "logoColor": "#e67e22",
+      "logoText": "DS"
+    },
+    {
+      "id": "lakdana-radio",
+      "name": "Lakdana Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://cp12.serverse.com/proxy/itnfm?mp=/stream",
+      "logoColor": "#8d6e63",
+      "logoText": "LA"
+    },
+    {
+      "id": "sithija-radio",
+      "name": "Sithija Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#1565c0",
+      "logoText": "SI"
+    },
+    {
+      "id": "mataka-radio",
+      "name": "Mataka Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/pk0rzavqgy8uv",
+      "logoColor": "#e65100",
+      "logoText": "MA"
+    },
+    {
+      "id": "digi-line-fm",
+      "name": "Digi Line FM",
+      "language": "English",
+      "streamUrl": "http://edge76.rdsnet.ro:84/digifm/digifm.mp3",
+      "logoColor": "#ff5252",
+      "logoText": "DL"
+    },
+    {
+      "id": "radio-plus-sinhala",
+      "name": "Radio Plus Sinhala",
+      "language": "Sinhala",
+      "streamUrl": "https://altair.streamerr.co/stream/8036",
+      "logoColor": "#00695c",
+      "logoText": "PS"
+    },
+    {
+      "id": "viberadio",
+      "name": "VibeRadio",
+      "language": "Sinhala",
+      "streamUrl": "http://centova32.instainternet.com:8063/.mp3",
+      "logoColor": "#8d6e63",
+      "logoText": "VI"
+    },
+    {
+      "id": "vidiyal-fm",
+      "name": "Vidiyal FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/zad51v3f4zhvv",
+      "logoColor": "#1abc9c",
+      "logoText": "VI"
+    },
+    {
+      "id": "sirilaka-radio",
+      "name": "Sirilaka Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://servidor16.brlogic.com:7084/live",
+      "logoColor": "#bf360c",
+      "logoText": "SI"
+    },
+    {
+      "id": "tamilsflashfm",
+      "name": "TamilsFlashFM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/4su4xk97gwzuv",
+      "logoColor": "#9b59b6",
+      "logoText": "TA"
+    },
+    {
+      "id": "siyane-radio",
+      "name": "Siyane Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ct2mbna8azzuv?rj-ttl=5&rj-tok=AAABcm-77KAAlLfzcFRY5SipAg",
+      "logoColor": "#e67e22",
+      "logoText": "SI"
+    },
+    {
+      "id": "radio-lanka-online",
+      "name": "Radio Lanka Online",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/",
+      "logoColor": "#00695c",
+      "logoText": "RA"
+    },
+    {
+      "id": "yazh-news-247",
+      "name": "Yazh News 24/7",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/zek2rcdrua0uv",
+      "logoColor": "#ff5722",
+      "logoText": "YN"
+    },
+    {
+      "id": "pirate-radio",
+      "name": "Pirate Radio",
+      "language": "English",
+      "streamUrl": "https://stream.zeno.fm/05hyw4a5kfhvv",
+      "logoColor": "#673ab7",
+      "logoText": "PI"
+    },
+    {
+      "id": "red-rose-fm",
+      "name": "Red Rose FM",
+      "language": "English",
+      "streamUrl": "https://stream.zenolive.com/tpz9rau551zuv.aac",
+      "logoColor": "#00695c",
+      "logoText": "RR"
+    },
+    {
+      "id": "siwhele-radio",
+      "name": "Siwhele Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden",
+      "logoColor": "#006064",
+      "logoText": "SI"
+    },
+    {
+      "id": "veliccham-fm",
+      "name": "Veliccham FM",
+      "language": "Sinhala",
+      "streamUrl": "http://centova32.instainternet.com:8063/.mp3",
+      "logoColor": "#1abc9c",
+      "logoText": "VE"
+    },
+    {
+      "id": "nidahas-fm",
+      "name": "Nidahas FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/q7u07dmk9k8uv",
+      "logoColor": "#880e4f",
+      "logoText": "NI"
+    },
+    {
+      "id": "sds-media-online-radio-fm",
+      "name": "SDS Media Online Radio FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/83v7vd4mtnhvv",
+      "logoColor": "#bf360c",
+      "logoText": "SM"
+    },
+    {
+      "id": "mdn-radio-sri-lanka",
+      "name": "MDN Radio Sri Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://eu2.fastcast4u.com/proxy/mapere00?mp=/1",
+      "logoColor": "#8d6e63",
+      "logoText": "MD"
+    },
+    {
+      "id": "idikada-radio",
+      "name": "Idikada Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/t4ubc90kmy8uv",
+      "logoColor": "#42a5f5",
+      "logoText": "ID"
+    },
+    {
+      "id": "newssri-fm",
+      "name": "Newssri FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/n0td29xv0p8uv?rj-ttl=5&rj-tok=AAABf2i4KOIAAV8K0gluzH2d6g",
+      "logoColor": "#ff9800",
+      "logoText": "NE"
+    },
+    {
+      "id": "indusara-radio",
+      "name": "Indusara Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/n86me57rzv8uv?rj-ttl=5&rj-tok=AAABehQ2O8IAIGYQqnSLUrddCQ",
+      "logoColor": "#ff9800",
+      "logoText": "IN"
+    },
+    {
+      "id": "pottuvil-fm",
+      "name": "Pottuvil FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/bnq2q7pn1wzuv.aac",
+      "logoColor": "#f39c12",
+      "logoText": "PO"
+    },
+    {
+      "id": "havilah-fm",
+      "name": "HaVilah FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/434ubnhq638uv?rj-ttl=5&rj-tok=AAABf1AyeMEACCitMdT7HteNUw",
+      "logoColor": "#e65100",
+      "logoText": "HA"
+    },
+    {
+      "id": "wide-radio",
+      "name": "WIDE Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/qbgyarwufzwuv",
+      "logoColor": "#e74c3c",
+      "logoText": "WI"
+    },
+    {
+      "id": "pottuvil-today",
+      "name": "Pottuvil Today",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/t4repqqzxwzuv.aac",
+      "logoColor": "#e65100",
+      "logoText": "PT"
+    },
+    {
+      "id": "hitz-fm-24",
+      "name": "HITZ FM 24",
+      "language": "Sinhala",
+      "streamUrl": "https://ec6.yesstreaming.net:4245/stream",
+      "logoColor": "#e74c3c",
+      "logoText": "HI"
+    },
+    {
+      "id": "eelaoosai",
+      "name": "Eelaoosai",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/nscuwq3p068uv",
+      "logoColor": "#42a5f5",
+      "logoText": "EE"
+    },
+    {
+      "id": "hustlerbhai",
+      "name": "Hustlerbhai",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/d2fkt8exyv8uv",
+      "logoColor": "#6a1b9a",
+      "logoText": "HU"
+    },
+    {
+      "id": "your-radio",
+      "name": "Your Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/smbyj6zbnigvv",
+      "logoColor": "#00bcd4",
+      "logoText": "YO"
+    },
+    {
+      "id": "youth-one-radio",
+      "name": "Youth One Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://ec6.yesstreaming.net:1235/stream",
+      "logoColor": "#e74c3c",
+      "logoText": "YO"
+    },
+    {
+      "id": "velicham-fm",
+      "name": "Velicham FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.muslimvanoli.com:1105/stream",
+      "logoColor": "#00bcd4",
+      "logoText": "VE"
+    },
+    {
+      "id": "oviyamfm",
+      "name": "OviyamFM",
+      "language": "Tamil",
+      "streamUrl": "https://s56.radiolize.com/radio/8000/radio.mp3",
+      "logoColor": "#d32f2f",
+      "logoText": "OV"
+    },
+    {
+      "id": "deemalk",
+      "name": "deema.lk",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ijifbugvfe1tv",
+      "logoColor": "#26a69a",
+      "logoText": "DL"
+    },
+    {
+      "id": "nalanda-91-brothers",
+      "name": "Nalanda 91 Brothers",
+      "language": "Sinhala",
+      "streamUrl": "https://servidor27.brlogic.com:7040/live",
+      "logoColor": "#ff5252",
+      "logoText": "NB"
+    },
+    {
+      "id": "rayyan-fm",
+      "name": "Rayyan FM",
+      "language": "Sinhala",
+      "streamUrl": "https://ec3.yesstreaming.net:2775/stream",
+      "logoColor": "#bf360c",
+      "logoText": "RA"
+    },
+    {
+      "id": "jadana-radio",
+      "name": "Jadana Radio",
+      "language": "Sinhala",
+      "streamUrl": "http://janus.shoutca.st:8188/;",
+      "logoColor": "#e74c3c",
+      "logoText": "JA"
+    },
+    {
+      "id": "radio-narammala",
+      "name": "Radio Narammala",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/qwh10q7ksp8uv",
+      "logoColor": "#4caf50",
+      "logoText": "NA"
+    },
+    {
+      "id": "radio-on-the-floor",
+      "name": "Radio on the Floor",
+      "language": "Sinhala",
+      "streamUrl": "https://cp11.serverse.com/proxy/livefm?mp=/stream",
+      "logoColor": "#00695c",
+      "logoText": "OF"
+    },
+    {
+      "id": "relaks-radio-tamil",
+      "name": "Relaks Radio Tamil",
+      "language": "Tamil",
+      "streamUrl": "https://s3.voscast.com:10885/live",
+      "logoColor": "#607d8b",
+      "logoText": "RT"
+    },
+    {
+      "id": "media-readers-fm",
+      "name": "Media Readers FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/nh5dhf8ynfhvv",
+      "logoColor": "#cddc39",
+      "logoText": "MR"
+    },
+    {
+      "id": "global-tamizha-fm",
+      "name": "Global Tamizha FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/yepfwngfvnttv",
+      "logoColor": "#e65100",
+      "logoText": "GT"
+    },
+    {
+      "id": "sinha-swara-radio",
+      "name": "Sinha Swara Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ntm7vows6xltv",
+      "logoColor": "#e67e22",
+      "logoText": "SS"
+    },
+    {
+      "id": "thafseer-fm",
+      "name": "Thafseer FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/eyqha1ncazzuv",
+      "logoColor": "#9b59b6",
+      "logoText": "TH"
+    },
+    {
+      "id": "vishwa-radio",
+      "name": "Vishwa Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://altair.streamerr.co/stream/8042",
+      "logoColor": "#795548",
+      "logoText": "VI"
+    },
+    {
+      "id": "seerah-fm",
+      "name": "Seerah FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ef8zpvp4nzzuv",
+      "logoColor": "#e91e63",
+      "logoText": "SE"
+    },
+    {
+      "id": "colour-radio",
+      "name": "Colour Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/uo3gmts0ilivv",
+      "logoColor": "#880e4f",
+      "logoText": "CO"
+    },
+    {
+      "id": "lets-fm",
+      "name": "LETs FM",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/ntm7vows6xltv",
+      "logoColor": "#880e4f",
+      "logoText": "LE"
+    },
+    {
+      "id": "isai-fm",
+      "name": "Isai FM",
+      "language": "Tamil",
+      "streamUrl": "https://stream.zeno.fm/7b78sdv2x1zuv",
+      "logoColor": "#26a69a",
+      "logoText": "IS"
+    },
+    {
+      "id": "radio-plus-evergreen",
+      "name": "Radio Plus Evergreen",
+      "language": "Sinhala",
+      "streamUrl": "https://altair.streamerr.co/stream/8072",
+      "logoColor": "#f39c12",
+      "logoText": "PE"
+    },
+    {
+      "id": "radio-plus-sri-lanka",
+      "name": "Radio Plus Sri Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://altair.streamerr.co/stream/8036",
+      "logoColor": "#607d8b",
+      "logoText": "PL"
+    },
+    {
+      "id": "radio-plus-hitz",
+      "name": "Radio Plus Hitz",
+      "language": "Sinhala",
+      "streamUrl": "https://altair.streamerr.co/stream/8054",
+      "logoColor": "#00bcd4",
+      "logoText": "PH"
+    },
+    {
+      "id": "supreme-music",
+      "name": "Supreme Music",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/mifsb80n7a3vv",
+      "logoColor": "#ff9800",
+      "logoText": "SM"
+    },
+    {
+      "id": "relaks-radio-lanka",
+      "name": "Relaks Radio Lanka",
+      "language": "Sinhala",
+      "streamUrl": "https://s1.voscast.com:11349/live",
+      "logoColor": "#e65100",
+      "logoText": "RE"
+    },
+    {
+      "id": "relaks-radio-sinhala",
+      "name": "Relaks Radio Sinhala",
+      "language": "Sinhala",
+      "streamUrl": "https://s3.voscast.com:10885/live",
+      "logoColor": "#26a69a",
+      "logoText": "RS"
+    },
+    {
+      "id": "anurata-radio",
+      "name": "Anurata Radio",
+      "language": "Sinhala",
+      "streamUrl": "https://stream.zeno.fm/bljlfuijqe1uv",
+      "logoColor": "#bf360c",
+      "logoText": "AN"
+    }
+  ]
+}
