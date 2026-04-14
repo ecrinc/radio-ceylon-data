@@ -7,7 +7,7 @@
       "language": "Sinhala",
       "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/",
       "logoColor": "#e74c3c",
-      "hidden": true,
+      "hidden": false,
       "logoText": "HF"
     },
     {
@@ -24,6 +24,7 @@
       "language": "Sinhala",
       "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden/stream/1/",
       "logoColor": "#3498db",
+      "hidden": true,
       "logoText": "SH"
     },
     {
